@@ -4,7 +4,7 @@ import { BsWhatsapp } from 'react-icons/bs';
 
 const CartDrawer = ({ isOpen, onClose, cart, addToCart, removeFromCart, totalPrice }) => {
   const [customerName, setCustomerName] = useState('');
-  const WHATSAPP_NUMBER = '917240100040';
+  const WHATSAPP_NUMBER = '919261822032';
 
   const handleWhatsAppOrder = () => {
     if (cart.length === 0) return;
